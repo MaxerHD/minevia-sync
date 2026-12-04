@@ -382,10 +382,10 @@
    "size": 53356203
   },
   {
-   "name": "minevia-jjk-0.5.0.jar",
-   "url": "files/minevia-jjk-0.5.0.jar",
-   "sha512": "dfb9203cdc3c4064386a3cc6a4ac1dfd701c1096dcb87c0a1581bd6d9faacfaaca500b5daf201f02df655966c55628c5976dd7b4da5559b0efc60e402d1ce559",
-   "size": 77095889
+   "name": "replaymod-1.21-2.6.28.jar",
+   "url": "https://cdn.modrinth.com/data/Nv2fQJo5/versions/DKvQ3lQq/replaymod-1.21-2.6.28.jar",
+   "sha512": "04b05bf704286f4ab3e974ca3c71ce218a5e05b89632c9c309a4d90769e1161b0fc335f8eb457327172a335792579ff43f13bcecd2e164a776115d2acd5cdb46",
+   "size": 15710248
   },
   {
    "name": "minevia-skins-1.2.1.jar",
