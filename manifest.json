@@ -238,12 +238,6 @@
    "size": 8142878
   },
   {
-   "name": "faceofhorror-3.3-fabric-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/LWhRxaou/versions/YtjEc035/faceofhorror-3.3-fabric-1.21.1.jar",
-   "sha512": "7736fe31d3edbee3ebbf0eb89a399bfa3bd9e08001bd1ca38d2402ca2415e3fc998dcd47e55d2ec66d2db5b043e9a150cedfcafba1d5981d9c02de5713d4027c",
-   "size": 4750948
-  },
-  {
    "name": "fallingleaves-1.17.1+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/Y0zS16Bk/fallingleaves-1.17.1%2B1.21.1.jar",
    "sha512": "a2e89d23f25fc7387f68e1055325367fd8a01d4267ea5f2612edd83b09948bd74cdc670e1397dcbcb91f2b599d46ece4f51c076fd0c364920228df0862f6acab",
@@ -266,12 +260,6 @@
    "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/UowdyPMu/firstperson-fabric-2.7.3-mc1.21.1.jar",
    "sha512": "b1e035d282ea4f1a2e1accb2bb4a45ab6ea0369b58b9536da5c7de0c533db0b295b95f140104c77c110eb2a4abf220ac95c1313a508e7930b82ec482ac16f9b5",
    "size": 1546239
-  },
-  {
-   "name": "From-The-Fog-1.21-1.21.1-v1.9.4-Forge-Fabric.jar",
-   "url": "https://cdn.modrinth.com/data/p1WH6sHr/versions/iZaSVw3p/From-The-Fog-1.21-1.21.1-v1.9.4-Forge-Fabric.jar",
-   "sha512": "d3b9e6e69d5d96adb30bc378a1784603baaed78d616f7dcc939d9b649a71967e8960dc8f4b7ee5a6d3195f95cbe8d2125dd539468cbda63fd15ea0190f726dde",
-   "size": 4649932
   },
   {
    "name": "fwa+1.21.1-1.3.7.jar",
@@ -308,12 +296,6 @@
    "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/hNFuJdDs/handson_delight-fabric-1.21.1-1.4.0.jar",
    "sha512": "7faa5a3776ee04242aa5501a31cea41a0c55c95008262ad7bc22d4d84f080a97cb50af51febd57d1433a33d097a38389cfc1ced9582b4a8b8d3551f4ea110cfa",
    "size": 730239
-  },
-  {
-   "name": "hollow-steve-1.21.1-fabric-4.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/rfgvBkts/versions/hw0JlqWS/hollow-steve-1.21.1-fabric-4.1.0.jar",
-   "sha512": "e0d3157d2235daf67044184ee7f2f7cc5a48c140901b5511a688f97052e42da2a12a64955d34b6a06aa291dd3efafda00da036281360b30338849116cbc4f29d",
-   "size": 2098082
   },
   {
    "name": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
@@ -482,12 +464,6 @@
    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Yx1tgJMI/ScalableLux-0.1.0.1%2Bfabric.d0d58ab-all.jar",
    "sha512": "bbfe02184c3bf3b0da28175574a5a236ce7c9acc00069addd69770857f2ac572924893f3eb033bbbc965afa9779c7a7f8fc54168f9e90481a40de92f6ee3645f",
    "size": 177266
-  },
-  {
-   "name": "serversidehorror-1.21.1-fabric-5.1.jar",
-   "url": "https://cdn.modrinth.com/data/RJ4U0qmn/versions/nQrmu57o/serversidehorror-1.21.1-fabric-5.1.jar",
-   "sha512": "7f60b337d5803eb2c905c597ba764a9598597aa921e5f030cdcb9149403c9e2f06f3e77ef2b6eb36ffdb4056245cb17fd3a153396f29c2bf4cc4ab2f94f49c65",
-   "size": 398892
   },
   {
    "name": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
