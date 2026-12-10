@@ -22,16 +22,16 @@
    "size": 1082585
   },
   {
-   "name": "BadOptimizations-2.4.1-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar",
-   "sha512": "2b66428bd98bd5ec0e09f2ec6af801cefb7b9b99cc4f0993daeaffe8d0ccc5ee0c2a73e9f38d4f92540ead0181704d2c9e946837ec05cf710fc3b20fce3b0cac",
-   "size": 283566
+   "name": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "sha512": "f11583b69e1749893d234f48a3ef29791f87f106b484241f8ef512dc2d93e85234950f93d281b427bcfeb1de7edd5d3122eac3e6de8a64682b45283f510de904",
+   "size": 122050
   },
   {
-   "name": "balm-fabric-1.21.1-21.0.67.jar",
-   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/HY6fKMHC/balm-fabric-1.21.1-21.0.67.jar",
-   "sha512": "186564af0d4e4d93dae479e5d86648e4adfd4bb46ba7fc5a3d11af38815220e4e558ad62073a7af1e4b63fd3f9636b9081db50a8eb80a1110a234eae0cbe2b63",
-   "size": 808190
+   "name": "balm-fabric-1.21.1-21.0.68.jar",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar",
+   "sha512": "4be80c0bffabfc1299191b094d9d1455e2edefc040e2d5c107d5d80495bc3f3890304de1ee1fc97d74288e38b1fed24a0c6685ae5b01d46d7fbbedd00dce7e59",
+   "size": 808195
   },
   {
    "name": "BetterThirdPerson-Fabric-1.21-1.9.0.jar",
@@ -100,10 +100,10 @@
    "size": 692966
   },
   {
-   "name": "CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/v7fZmKvM/CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar",
-   "sha512": "b7df5f09693b8a5227b9fed27929b5a2f392b867a6f7c8e725f433ee869ba379b59d0ec78c8283864bd5b84c2c146fe874ebdc59872d9a87595ed88373f95779",
-   "size": 1257391
+   "name": "CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Ise84NW9/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+   "sha512": "4c5e010d1e13cd82d0db1b606d1e80dd0f4f46fdd1eaccbc46ec1bedb8f0eb3d3e8c73cfefa739a2f08d937845e45b8728c0b48f5ef0b7f3bf2157992af00c0a",
+   "size": 1257310
   },
   {
    "name": "cristellib-fabric-1.21.1-3.1.7.jar",
@@ -118,22 +118,22 @@
    "size": 126158
   },
   {
-   "name": "deimos-1.21.1-fabric-2.8.jar",
-   "url": "https://cdn.modrinth.com/data/WQaxNzFg/versions/zzENcchW/deimos-1.21.1-fabric-2.8.jar",
-   "sha512": "f48bbb124a7d22a634110c1b0fae8643de57aa58055d5947cf8a8119d8c7dbd7a94bc539e6384a72d69c82c02d8d2e9750801e798a46b263ec571242c991a6fd",
-   "size": 49809
+   "name": "deimos-1.21.1-fabric-2.9.jar",
+   "url": "https://cdn.modrinth.com/data/WQaxNzFg/versions/kMayq0Xz/deimos-1.21.1-fabric-2.9.jar",
+   "sha512": "2dfec335d5ed023b5c1179d53024b64ffb63548214dc18583badb41003b832ccd4773113cbe278c9c2cf9c8a7d7a6af942bffb704a4d1a68e7de0c7739c461f6",
+   "size": 49871
   },
   {
-   "name": "diegesis-fabric-1.21.1-1.0.0-beta.8.jar",
-   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/O8v5ZZBh/diegesis-fabric-1.21.1-1.0.0-beta.8.jar",
-   "sha512": "a94fd60877f4b079c5d37ec6e2343427784ea5f98fcce62c9a74277adefa1bdc12ba1748ddf883aa8406b396adfd28a89410b338017a39bf0c0e36b736cba0f7",
-   "size": 803116
+   "name": "diegesis-fabric-1.21.1-1.0.0-beta.23.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/FuEH298N/diegesis-fabric-1.21.1-1.0.0-beta.23.jar",
+   "sha512": "ba0c7d438662457fac128f7f318ed78f2396158f0da643b56ebe2d47638afe4662970285bab7d1cfe8da02f795916f9d48fd9f55bc4da427f2a8cfa305bf59af",
+   "size": 1602280
   },
   {
-   "name": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-   "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
-   "size": 28289212
+   "name": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+   "sha512": "42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935",
+   "size": 30175105
   },
   {
    "name": "dungeons-and-taverns-v4.4.4.jar",
@@ -196,22 +196,22 @@
    "size": 117193
   },
   {
-   "name": "entityculling-fabric-1.12.1-mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/ePsqkPkO/entityculling-fabric-1.12.1-mc1.21.1.jar",
-   "sha512": "8b0e2a54a4b08edeb2aaf2dd4d6d20f152f7a88ddc266525f79661b46bfd00638d7ff03a628f258d0f27f2f99728ce1ffc182c0d547a686df7d3544b549d2b9b",
-   "size": 1533262
+   "name": "entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "sha512": "f08e7df50ca264a45a125df707fa529af95f8bf31f4323a8c7c2c8a739cea93ceabcbcb6c3dc9ffe968a20141a3ca2f6d0cfadc18314cdc165480f231c40b5f0",
+   "size": 1536680
   },
   {
-   "name": "entity_model_features-3.3.12-1.21-fabric.jar",
-   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/90RfzkYP/entity_model_features-3.3.12-1.21-fabric.jar",
-   "sha512": "0ab99fec33bb27334adf002b911f2834bd5cecc1e9a02acb6b7eda1b5e989cc704b7c35a0ee716fe86d43e4f20b5307a2dd55766b1018c4e1422c863d411c013",
-   "size": 653743
+   "name": "entity_model_features-3.3.16-1.21-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/NZ6CBwrX/entity_model_features-3.3.16-1.21-fabric.jar",
+   "sha512": "ac9f286cefa49cc61ba27dfb8784cf3911c9795875990fcc992e96e97d37f235881249f8631ae645a0be54c8ebc6f7d607c5575e74316f2b085cf70e97b9de95",
+   "size": 672858
   },
   {
-   "name": "entity_texture_features-7.2.7-1.21-fabric.jar",
-   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/AMUABkxD/entity_texture_features-7.2.7-1.21-fabric.jar",
-   "sha512": "a21a652b63aaa56f0fb306ec07d33061f28eca6bf89ce6dc99c37b7efc963adbc98bdada1d0074277e4da6b3eb3c63ac453541bf80ecd5dc142203e3ca7f6219",
-   "size": 805015
+   "name": "entity_texture_features-7.2.9-1.21-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/khMCYMpZ/entity_texture_features-7.2.9-1.21-fabric.jar",
+   "sha512": "9c0fade40d54fa2bc64fbb5e0f31b63589cadec5c5b8d5a8e158564a1cfceac04dd60b9436820ee978e35e48e3dda5725bdec72ecffaeee3bc9fe2d1f6f5ee38",
+   "size": 813065
   },
   {
    "name": "ExplorersCompass-1.21.1-2.6.0-fabric.jar",
@@ -226,16 +226,16 @@
    "size": 114621
   },
   {
-   "name": "fabric-api-0.116.18+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
-   "sha512": "9f721c253ae2e9823cb548e8ec132c9928f80a65184e9b8dcfc489a8d632df20cbfea1e65ff8a4333bdb295c41fbe2228b43e4d41c7355d42ed4637a785840a1",
-   "size": 2453884
+   "name": "fabric-api-0.116.19+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+   "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82",
+   "size": 2453994
   },
   {
-   "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
-   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
-   "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d",
-   "size": 8142878
+   "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+   "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+   "size": 8344584
   },
   {
    "name": "fallingleaves-1.17.1+1.21.1.jar",
@@ -262,10 +262,10 @@
    "size": 1546239
   },
   {
-   "name": "fwa+1.21.1-1.3.7.jar",
-   "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/ALikGbmR/fwa%2B1.21.1-1.3.7.jar",
-   "sha512": "ca716986125d8913ae4ee5d37f75bf15c43c15c76600ea8643acd57e03b48a40a8e18a00b7a4c3223618a43ccee7ec29498bde2e2482bca9f6b344b511ce9378",
-   "size": 419157
+   "name": "fwa+1.21.1-1.3.10.jar",
+   "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/kmS9pLSd/fwa%2B1.21.1-1.3.10.jar",
+   "sha512": "65a695a62b68f31fba65f2dd3b558ab267b1bc868cdf4ebc7e62f075756c793a068682055061c50e93c81237cf9b1cfd6f523f3b773d10e7d2a8fee26b68ca8f",
+   "size": 420011
   },
   {
    "name": "fzzy_config-0.7.7+1.21.jar",
@@ -274,10 +274,10 @@
    "size": 2387721
   },
   {
-   "name": "geckolib-fabric-1.21.1-4.9.3.jar",
-   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar",
-   "sha512": "e26a1c15d10cf5c1234309dbb82fb23d4783b2594b2454b16a9c964fab9e9912be66904b03eb01ebb94dada298d98de18d66f5e3f4173f771579b56e13f7da16",
-   "size": 664463
+   "name": "geckolib-fabric-1.21.1-4.9.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+   "sha512": "5ae4a66aee1e1e1d9d1c03ffd6b5adc81f59c5b572a34c0c9e10ae91032afb0b2f01f8b2af5d45fc700c48c7a3752c06d0b7c7f2132703871fe14332816d91d9",
+   "size": 669054
   },
   {
    "name": "graveyard-FABRIC-4.0.1+mc1.21.1.jar",
@@ -292,10 +292,10 @@
    "size": 7127377
   },
   {
-   "name": "handson_delight-fabric-1.21.1-1.4.0.jar",
-   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/hNFuJdDs/handson_delight-fabric-1.21.1-1.4.0.jar",
-   "sha512": "7faa5a3776ee04242aa5501a31cea41a0c55c95008262ad7bc22d4d84f080a97cb50af51febd57d1433a33d097a38389cfc1ced9582b4a8b8d3551f4ea110cfa",
-   "size": 730239
+   "name": "handson_delight-fabric-1.21.1-1.9.1.jar",
+   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/dkiEcUyV/handson_delight-fabric-1.21.1-1.9.1.jar",
+   "sha512": "77e013ccd155ae9894a62c86e3b242bdba41808605c5c50b95f88b7ea691e293f00622ba5c516833af0cee5358f78f97d430dae31ade698cce892876cd9dea46",
+   "size": 2049417
   },
   {
    "name": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
@@ -322,10 +322,10 @@
    "size": 740746
   },
   {
-   "name": "lambdynamiclights-4.8.11+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
-   "sha512": "0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c",
-   "size": 2023375
+   "name": "lambdynamiclights-4.8.12+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+   "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948",
+   "size": 2023379
   },
   {
    "name": "libIPN-fabric-1.21.1-6.6.3.jar",
@@ -388,10 +388,10 @@
    "size": 975846
   },
   {
-   "name": "moonlight-1.21.1-3.8.0-fabric.jar",
-   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rNZyhcD6/moonlight-1.21.1-3.8.0-fabric.jar",
-   "sha512": "4e706e6412cbec3b4eb90dd78576e5cca8decc118a10f6423fcf95708b60472b81e7cabbec1385543a1ff3f1960a804735aa61454ad10f85acc0600056fe12c7",
-   "size": 2338478
+   "name": "moonlight-1.21.1-3.9.4-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/UE3QIyYh/moonlight-1.21.1-3.9.4-fabric.jar",
+   "sha512": "8db7b011fc8bdcb78faeb8c02a8adf63db1ddccbbb5e3e5012496f4a1725609d7cb991714aecfb3f87ca8f2e52c8f9c549b8e374b6bad38aa055d7a788a2accb",
+   "size": 2432544
   },
   {
    "name": "mooseman-fabric-1.0.0+1.21.1.jar",
@@ -424,10 +424,10 @@
    "size": 1115164
   },
   {
-   "name": "particlerain-4.0.3+1.21.1-fabric.jar",
-   "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/GBivJmD5/particlerain-4.0.3%2B1.21.1-fabric.jar",
-   "sha512": "9b5934f6550055f634a60620ed5230a3cc211b3e3e86876e3b82dbaa7322f700c23dc73516e5c6893b9d45c962e0f25f285501148849b4334007ada56c6da544",
-   "size": 627175
+   "name": "particlerain-4.0.4+1.21.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/1kt3PbtY/particlerain-4.0.4%2B1.21.1-fabric.jar",
+   "sha512": "e60c4bd9ec27df6841e7108b8007ac85c3bdb7dd5d265d32f9566e30864559c677986a6c13b456880af45682338c451031bfe89b3bc5c1f045eef3518a6d991f",
+   "size": 630235
   },
   {
    "name": "PatPat-1.3.1+1.21.1+fabric.jar",
@@ -448,10 +448,10 @@
    "size": 5694024
   },
   {
-   "name": "reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/XtuPOKUN/reeses-sodium-options-fabric-2.2.4%2Bmc1.21.1.jar",
-   "sha512": "7784880c4dedae15e3e03c6de4cfa67a9ed242006f90b764c0fa6fda8679e219ca6c9987aae76ec9b0fff6f8cc38fff86b16e2836aaa0200998c9de938617d3e",
-   "size": 257229
+   "name": "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/LY0HYKHO/reeses-sodium-options-fabric-2.2.9%2Bmc1.21.1.jar",
+   "sha512": "f8c0cd9b1ebb35b32f2388328216570bd30745a42c825783255e8aec4d122fd5d3b19c9cbbf6ca5085e6df7e2d733da10cb49101a23bf418dd95226144907233",
+   "size": 265239
   },
   {
    "name": "resourcefullib-fabric-1.21-3.0.12.jar",
@@ -466,28 +466,28 @@
    "size": 177266
   },
   {
-   "name": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
-   "sha512": "f7f6256b0d0636fac6d87ff7d06d0fa033348db23b4d1dd3b3671224ec90a28f51718226f993b44e9f02394f5b8f636199c47a0ccc9c4cdfb05fade1c1b8cbf6",
-   "size": 1914438
+   "name": "skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+   "sha512": "fc61f9c4ba599fa5816d9125c71f52a042199c40f5d262d1190fce06521aa88d5ca71b525da566e01c02ae07adbd01afc68f07b13e77423b5a83b98f9cbc630f",
+   "size": 1915293
   },
   {
-   "name": "sodium-extra-fabric-0.9.5+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/CmiqMBZT/sodium-extra-fabric-0.9.5%2Bmc1.21.1.jar",
-   "sha512": "2587475562472b7e5cdc8c2b4409de498815402156524242acbad9672a0c348288b9b3328ec82b9300593d1a02eb71022704742889e5b33b755f75709cf16827",
-   "size": 492939
+   "name": "sodium-extra-fabric-0.9.7+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/UsLjElKS/sodium-extra-fabric-0.9.7%2Bmc1.21.1.jar",
+   "sha512": "18b5056217aa58d2660004ce4b4fd7074401bde1dd5aa4eb0be6b82905d0f025c9f9401b11d9dda41d23e34ca2fab851ebcc9f3545c943d009023038af9bb256",
+   "size": 492969
   },
   {
-   "name": "sodium-fabric-0.8.13+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
-   "sha512": "8614a374593698069a80ac74de8cd9c28f3928d16819a0e0d6320b538e823f7e54e8be06d5ea5a9c268beb0e02073209d1f831a02dede851588b972367680853",
-   "size": 1574609
+   "name": "sodium-fabric-0.8.15+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+   "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0",
+   "size": 1578370
   },
   {
-   "name": "sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
-   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/BYhL3BDk/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
-   "sha512": "b30ca4c5df0e692d779c107c20719d2920021cc44ee07811f2a7c01cf190fc7433798ab35dee10b31a312fd3f1b0f231cc29d04ebd086b82e2068a878080f236",
-   "size": 205305
+   "name": "sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/6O6AtcYQ/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+   "sha512": "1143871af876c06fa578a458b6789c773351ef76ee98aa029e67c5c8fb3a4ca51362d5451612e77467337522c423a118c549c27a4934054b712885462a41ad5b",
+   "size": 208729
   },
   {
    "name": "stupid-block-animations-0.1.3+1.21.1-fabric.jar",
@@ -496,16 +496,16 @@
    "size": 346388
   },
   {
-   "name": "SubtleEffects-fabric-1.21.1-1.15.1.jar",
-   "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/A5xd5a9k/SubtleEffects-fabric-1.21.1-1.15.1.jar",
-   "sha512": "0f027bbd4e6d73345aaf9775d7b18c9133c59f038510f98904711ba89c27eeb12bbabe9ff96aa92244d3b2be3ee5dcc682462f9845fd5f0e4130d9c6d386fac2",
-   "size": 3443067
+   "name": "SubtleEffects-fabric-1.21.1-1.15.3.jar",
+   "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/MYSPMJrC/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+   "sha512": "87698eafd9f3262978f6b3ea85d732c30881a7b549d77e948f0aa33464be1afb74b3e72eff6265f0a99edb7fb0093d1177a4e756c1550496313f72d7852cb255",
+   "size": 3492627
   },
   {
-   "name": "supplementaries-1.21.1-4.0.2-fabric.jar",
-   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/CjTooKpp/supplementaries-1.21.1-4.0.2-fabric.jar",
-   "sha512": "b55d0251f0f563ea6d7a415d0d99041eeba98b1ba0db0b884e9f10039ea2690fd9f2a9bf7b598b0235bfd8990e95a5c422b02df828bef6967927d92a7c00c476",
-   "size": 13669146
+   "name": "supplementaries-1.21.1-4.1.5-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/x4jogQ19/supplementaries-1.21.1-4.1.5-fabric.jar",
+   "sha512": "f47204374b3a667a451804db8a92caa6311a161a62d3b27bf6709fdbfb0021e2c3aae5a2c9ebe37a417a8f96618f0b440b04498a16a1182e038f165f96b49426",
+   "size": 13779526
   },
   {
    "name": "Terralith_1.21.x_v2.6.2.jar",
@@ -556,10 +556,10 @@
    "size": 268435
   },
   {
-   "name": "waystones-fabric-1.21.1-21.1.46.jar",
-   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/nSAwjAk4/waystones-fabric-1.21.1-21.1.46.jar",
-   "sha512": "b301a1afb7e13fe8a4a28330b0bd8c0da3eb829d85e50fc04fc86868388ecf3222d24ce49a361bbac2153ce3abf792d7c0dc91fc94022f5b4f5f214a0ef0e183",
-   "size": 1248666
+   "name": "waystones-fabric-1.21.1-21.1.48.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar",
+   "sha512": "461d691cb2569f0b32d340528b177e47438d66bfcaf8b5289b61ddcd429b9b9b0c8dbe40225cbda5321f90ae8719d92bee5c38c794377936540ae5820fb56716",
+   "size": 1284831
   },
   {
    "name": "weatherglass-0.6.0-1.21.1-fabric.jar",
